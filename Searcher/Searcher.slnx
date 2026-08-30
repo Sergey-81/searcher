@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Searcher/Searcher.vcxproj" Id="01b1825d-f4d4-4d23-8da1-d8cec9536924" />
+</Solution>
